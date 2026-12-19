@@ -150,51 +150,13 @@
   </section>
 
   <section id="contact" class="section">
-  <h2>Contact Me</h2>
-  <form id="contact-form">
-    <input type="text" name="name" placeholder="Your Name" required />
-    <input type="email" name="email" placeholder="Your Email" required />
-    <textarea name="message" placeholder="Your Message" required></textarea>
-
-    <div id="recaptcha-container"></div>
-
-    <button type="submit">Send</button>
-  </form>
-
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-  <script src="config.js"></script>
-  <script src="main.js"></script>
-
-  <style>
-    #recaptcha-container {
-      margin: 1rem 0;
-      display: flex;
-      justify-content: center;
-    }
-
-    .g-recaptcha {
-      transform: scale(0.95);
-      transform-origin: 0 0;
-    }
-
-    #contact-form input,
-    #contact-form textarea {
-      display: block;
-      width: 100%;
-      margin-bottom: 0.75rem;
-      padding: 0.5rem;
-      font-size: 1rem;
-    }
-
-    #contact-form button {
-      padding: 0.5rem 1.5rem;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-  </style>
-</section>
+    <h2>Contact Me</h2>
+    <p>The best way to reach me is by email or on LinkedIn.</p>
+    <div class="contact-links">
+      <a id="email-link" class="contact-btn" data-user="shuvamsamantawork" data-domain="gmail.com">✉️ Email</a>
+      <a href="https://www.linkedin.com/in/shuvamsamanta/" target="_blank" rel="noopener" class="contact-btn">💼 LinkedIn</a>
+    </div>
+  </section>
 
 
   <footer>
