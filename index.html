@@ -17,8 +17,9 @@
             </button>
             <div class="dropdown-menu" id="dropdownMenu">
               <a href="#home">Home</a>
-              <a href="#about">About</a>
-              <a href="#projects">Projects</a>
+              <a href="#experience">Experience</a>
+              <a href="#education">Education</a>
+              <a href="#skills">Skills</a>
               <a href="#contact">Contact</a>
 
               <div class="submenu-container">
@@ -40,9 +41,9 @@
   <section id="home" class="hero">
     <div class="hero-text">
     <h2>Hi, I'm Shuvam Samanta</h2>
-    <p>I’m a BTech ECE student who loves mixing curiosity, creativity, and code. Whether it’s building a chatbot, a calorie tracker, OSINT Investigation, Cybersecurity, or learning through my Indian Railways internship, I’m all about using tech to solve real-world problems in meaningful ways.</p>
-    <a href="#projects" class="btn">View Projects</a>
-    <!--a href="SHUVAM SAMANTA (RESUME).pdf" class="btn">Resume</a-->
+    <p class="hero-role">Signal Processing Engineer | Kolkata</p>
+    <p>Signal Processing Engineer with hands-on experience in Embedded Navigation and Image Processing. Specializing in GNSS/INS hardware configuration, low-level binary stream decoding on industrial CM5 architecture, and the development of proprietary image thresholding algorithms. Skilled in Python (NumPy, OpenCV), C, C++, and MATLAB.</p>
+    <a href="#experience" class="btn">View Experience</a>
     </div>
     <div class="hero-image-wrapper">
       <div class="hero-image">
@@ -62,33 +63,90 @@
   </section>
 
 
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <p>Hi! I’m currently pursuing my BTech in Electronics and Communication Engineering, where I get to live at the crossroads of curiosity, creativity, and cutting-edge tech. I’ve built projects that reflect this blend—like a chatbot web app using Next.js, ShadCN, and Gemini API, and an AI-powered calorie tracking app that analyzes food from images.</p>
+  <section id="experience" class="section">
+    <h2>Experience</h2>
 
-    <p>I have a solid foundation in C and C++, and I’m actively sharpening my skills in Python and HTML, CSS, JavaScript. I'm always up for building things that solve real problems, whether it's through clean code, smart design, or teamwork that actually clicks.</p>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Engineer I – Signal Processing <span class="entry-org">· Sisir Radar, Kolkata</span></h3>
+        <span class="entry-date">Jul 2026 – Present</span>
+      </div>
+      <ul>
+        <li>Built an automated height-gated triggering system that decodes a live binary navigation stream and activates the target subsystem once the platform crosses a set altitude.</li>
+        <li>Configured a GNSS/INS navigation system for binary telemetry output to an industrial CM5 platform, enabling acquisition of navigation, GNSS and system-status data.</li>
+        <li>Developed a Python-based binary protocol parser implementing frame synchronisation and CRC-16 integrity validation to extract navigation and solution-status parameters for the trigger logic.</li>
+        <li>Implemented GNSS/INS velocity-aided navigation processing, integrating INS velocity components (X/Y/Z) with GNSS velocity measurements to derive aided geodetic position (latitude, longitude, altitude) and velocity outputs.</li>
+      </ul>
+    </div>
 
-    <p>In June 2024, I interned with Indian Railways, which gave me firsthand insight into how large-scale systems work—and how tech can make them better. I'm passionate about pushing beyond the expected and constantly looking for new ways to learn, grow, and create impact with technology.</p>
-  
-    <p>In June-July 2025, I did an internship at Academy of Skill Development on Cybersecurity and Ethical Hacking. Worked on a project on determining  the legitimacy of a certain website. I'm very passoinate about learning in this domain and currently am trying to develop myself in this area. </p>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Signal Processing Intern <span class="entry-org">· Sisir Radar, Kolkata</span></h3>
+        <span class="entry-date">Jan 2026 – Jun 2026</span>
+      </div>
+      <ul>
+        <li>Wrote proprietary image thresholding algorithms in Python using NumPy and OpenCV and developed a GUI using PyQt.</li>
+        <li>Started work on processing navigation data from a GNSS/INS unit.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Cyber Security &amp; Ethical Hacking Intern <span class="entry-org">· Academy of Skill Development</span></h3>
+        <span class="entry-date">Jun 2025 – Jul 2025</span>
+      </div>
+      <ul>
+        <li>Ran an OSINT investigation into a suspected scam website, using WHOIS, nslookup, theHarvester, crt.sh, Shodan and Google Dorking to judge whether the domain was legitimate.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Railway Signalling Intern <span class="entry-org">· South Eastern Railway, Kharagpur Division</span></h3>
+        <span class="entry-date">Jun 2024 – Jul 2024</span>
+      </div>
+      <ul>
+        <li>Hands-on work with railway signalling, Kyosan electronic interlocking, computer networking and integrated security systems.</li>
+      </ul>
+    </div>
   </section>
 
-  <section id="projects" class="section">
-    <h2>Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <h3>AI-Powered Chatbot Web App</h3>
-        <p>Built a sleek and responsive chatbot interface using Next.js, ShadCN, and integrated Gemini API to handle user prompts and generate intelligent responses. The app features a smooth, modern UI and supports multi-turn conversations, image input, and basic document upload functionalities—offering a real-time, interactive AI assistant experience right in the browser.</p>
+  <section id="education" class="section">
+    <h2>Education</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>BTech in Electronics and Communication Engineering</h3>
+        <span class="entry-date">2022 – 2026</span>
       </div>
-      <div class="project-card">
-        <h3>Calorie Counter App</h3>
-        <p>Uses AI to detect food and calculate nutrition from an image. Built with HTML, CSS, JS & llama-4-scout & ImageBB API.</p>
-      </div>
-      <!--div class="project-card">
-        <h3>3D Heart Reconstruction Using Ultrasonic Sensor Data</h3>
-        <p>This project focuses on reconstructing a 3D model of the human heart using time-intensity data from ultrasonic sensors, diverging from traditional ultrasonography image-based methods.If results are achieved then it will work by interpreting limited 2D cross-sections and depth cues, the goal is to generate a detailed volumetric representation for improved cardiac analysis. Currently under active development, the project continues to evolve through ongoing experimentation.</p>
-      </div-->
+      <p>Heritage Institute of Technology, Kolkata · DGPA 8.85/10.0</p>
     </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Higher Secondary (12th), Science</h3>
+        <span class="entry-date">2020 – 2022</span>
+      </div>
+      <p>Uttarpara Govt. High School · 82%</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Secondary (10th)</h3>
+        <span class="entry-date">2014 – 2020</span>
+      </div>
+      <p>Patha Bhavan, Dankuni · 93%</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt><dd>Python, C, C++, HTML, CSS</dd>
+      <dt>Navigation</dt><dd>GNSS/INS velocity aiding, binary protocol decoding, Industrial CM5</dd>
+      <dt>Image Processing</dt><dd>Thresholding (OpenCV, NumPy)</dd>
+      <dt>Tools</dt><dd>MATLAB, LTSpice, WHOIS, Shodan, Google Dorking</dd>
+    </dl>
   </section>
 
   <section id="contact" class="section">
@@ -140,36 +198,9 @@
 
 
   <footer>
-    <p>© 2025 Shuvam Samanta. All rights reserved.</p>
+    <p>© 2026 Shuvam Samanta. All rights reserved.</p>
   </footer>
 
-  <script src="script.js">
-    document.addEventListener("DOMContentLoaded", () => {
-    const toggles = document.querySelectorAll(".submenu-toggle");
-
-    toggles.forEach(toggle => {
-      toggle.addEventListener("click", (e) => {
-        const submenu = toggle.nextElementSibling;
-
-        // Toggle .show class
-        submenu.classList.toggle("show");
-
-        // Close all others
-        document.querySelectorAll(".submenu").forEach(menu => {
-          if (menu !== submenu) menu.classList.remove("show");
-        });
-
-        // Prevent the event from bubbling to document click
-        e.stopPropagation();
-      });
-    });
-
-    // Close on outside click
-    document.addEventListener("click", () => {
-      document.querySelectorAll(".submenu").forEach(menu => menu.classList.remove("show"));
-    });
-  });
-
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
